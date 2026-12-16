@@ -1,4 +1,4 @@
-# Agent instructions ({{ cookiecutter.project_name }})
+# Agent instructions ({{ project_name }})
 
 This file is **repo-local guidance** for coding agents (Cursor, Claude Code, Copilot, and similar) working in this repository. It is the **canonical** place to record project-specific conventions and lessons learned. Prefer updating this file over one-off chat memory.
 
@@ -25,7 +25,7 @@ When adding dependencies, prefer declaring them in **`pyproject.toml`** and sync
 
 ## Repository layout (expectations)
 
-- **Package code**: `{{ cookiecutter.__module_name }}/` — main library and CLI.
+- **Package code**: `{{ __module_name }}/` — main library and CLI.
 - **Tests**: `tests/` — mirror public behavior; prefer pytest functions over heavy class taxonomies unless the codebase already uses patterns.
 - **Docs**: `docs/` — Markdown for MkDocs; keep navigation in `mkdocs.yaml` when adding pages.
 - **Config**: `pyproject.toml` at repo root; avoid duplicating tool config in random dotfiles.

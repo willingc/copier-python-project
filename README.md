@@ -1,4 +1,4 @@
-# Cookiecuter Python Project Template
+# Copier Python Project Template
 
 A modern, opinionated Python project template for data science and scientific computing projects.
 
@@ -9,6 +9,7 @@ This template creates a fully-featured Python project with modern tooling and be
 ## Features
 
 ### 🏗️ Project Structure
+
 - **Modular design** with separate modules for CLI, models, preprocessing, schemas, and utilities
 - **Source layout** with proper package structure
 - **Comprehensive testing** setup with pytest and coverage
@@ -16,6 +17,7 @@ This template creates a fully-featured Python project with modern tooling and be
 - **Marimo notebooks** for reactive exploratory work
 
 ### 🛠️ Modern Tooling
+
 - **Pixi** for fast, reliable dependency management
 - **Typer** for beautiful CLI interfaces
 - **Pre-commit** for code quality hooks
@@ -23,12 +25,14 @@ This template creates a fully-featured Python project with modern tooling and be
 - **Interrogate** for documentation coverage
 
 ### 📦 Pre-configured Dependencies
+
 - **Data Science Stack**: pandas, numpy, scikit-learn, matplotlib, seaborn
 - **Scientific Computing**: scipy, pymc, jax
 - **Development Tools**: typer, python-dotenv, pyprojroot
 - **Optional CUDA Support** for GPU acceleration
 
 ### 🔧 Development Workflow
+
 - **Automatic Git setup** with GitHub integration
 - **Pre-commit hooks** for code quality
 - **Environment variable management**
@@ -40,18 +44,18 @@ This template creates a fully-featured Python project with modern tooling and be
 
 Before using this template, ensure you have:
 
-1. **Pixi** installed: https://pixi.sh
+1. **Pixi** installed: <https://pixi.sh>
 2. **GitHub CLI** installed: `pixi global install gh`
 3. **GitHub authentication**: `gh auth login`
 
 ### Quick Start
 
 ```bash
-# Install cookiecutter if you haven't already
-pip install cookiecutter
+# Install copier if you haven't already
+uvx tool install copier
 
 # Generate a new project
-cookiecutter https://github.com/your-username/cookiecutter-python-project
+copier copy <template_directory> <destination_directory>
 
 # Follow the prompts to customize your project
 ```
@@ -70,6 +74,7 @@ The following are inferred automatically from your environment (no prompts):
 - **email**: From `git config user.email`
 
 The template automatically generates:
+
 - **__project_kebabcase**: URL-friendly version (e.g., "my-awesome-analysis")
 - **__project_snakecase**: Python-friendly version (e.g., "my_awesome_analysis")
 - **__module_name**: Python module name
@@ -78,7 +83,7 @@ The template automatically generates:
 
 ## Generated Project Structure
 
-```
+```bash
 your-project/
 ├── src/
 │   └── your_project/
@@ -204,6 +209,7 @@ export DATABASE_URL="your-database-url"
 ### Pre-commit Hooks
 
 The template includes pre-commit hooks for:
+
 - Formatting and linting (Ruff, including import sorting via the `I` rules)
 - Documentation coverage (Interrogate)
 
@@ -217,7 +223,7 @@ python -m build
 python -m twine upload dist/*
 ```
 
-### Documentation
+### Documentation publishing
 
 Documentation is automatically built and can be deployed to GitHub Pages:
 
@@ -226,7 +232,7 @@ Documentation is automatically built and can be deployed to GitHub Pages:
 pixi run build-docs
 
 # Deploy to GitHub Pages (if configured)
-mkdocs gh-deploy
+zensical gh-deploy
 ```
 
 ## Customization
@@ -240,9 +246,10 @@ mkdocs gh-deploy
 ### Modifying Templates
 
 The template uses Jinja2 templating. Key variables:
-- `{{ cookiecutter.project_name }}`: Full project name
-- `{{ cookiecutter.__module_name }}`: Python module name
-- `{{ cookiecutter.__package_name }}`: Package name
+
+- `{{ project_name }}`: Full project name
+- `{{ __module_name }}`: Python module name
+- `{{ __package_name }}`: Package name
 
 ### Hooks
 
@@ -279,7 +286,7 @@ The template includes pre and post-generation hooks:
 
 ### Common Issues
 
-**Pixi not found**: Install from https://pixi.sh
+**Pixi not found**: Install from <https://pixi.sh>
 
 **GitHub CLI not authenticated**: Run `gh auth login`
 
@@ -291,7 +298,7 @@ The template includes pre and post-generation hooks:
 
 - Check the [Pixi documentation](https://pixi.sh)
 - Review [Typer documentation](https://typer.tiangolo.com)
-- See [MkDocs Material documentation](https://squidfunk.github.io/mkdocs-material/)
+- See [Zensical documentation](https://zensical.org)
 
 ## Contributing
 
@@ -305,3 +312,7 @@ To contribute to this template:
 ## License
 
 This template is licensed under the MIT License.
+
+## Attribution
+
+This copier template is based on Eric Ma's work on cookiecutter-python-project and pyds-cli. Check out Eric's blog too.

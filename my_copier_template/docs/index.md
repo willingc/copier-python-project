@@ -1,6 +1,6 @@
-# {{ cookiecutter.project_name }} }}
+# {{project_name}}
 
-Welcome to the repository for the {{ cookiecutter.project_name }} }} project!
+Welcome to the repository for the {{project_name}}project!
 
 ## Quickstart
 
@@ -14,13 +14,13 @@ pip install {{ cookiecutter.__package_name }}
 ### Install from source
 
 ```bash
-pip install git@github.com:__GITHUB_USERNAME__/{{ cookiecutter.__repo_name }}
+pip install git@github.com:__GITHUB_USERNAME__/{{__repo_name}}
 ```
 
 ### Build and preview docs
 
 ```bash
-mkdocs serve
+zensical serve
 ```
 
 ## Why this project exists

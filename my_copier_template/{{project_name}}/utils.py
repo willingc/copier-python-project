@@ -1,1 +1,1 @@
-"""Utilities for {{ cookiecutter.project_name }}."""
+"""Utilities for {{project_name}}."""

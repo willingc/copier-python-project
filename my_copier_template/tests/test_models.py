@@ -1,1 +1,1 @@
-"""Tests for {{ cookiecutter.project_name }}'s machine learning models."""
+"""Tests for {{project_name}}'s machine learning models."""

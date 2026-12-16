@@ -1,1 +1,1 @@
-"""Tests for {{ cookiecutter.__module_name }}.cli."""
+"""Tests for {{__module_name}}.cli."""

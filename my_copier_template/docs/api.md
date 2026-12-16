@@ -1,3 +1,3 @@
-# Top-level API for {{ cookiecutter.project_name }}
+# Top-level API for {{project_name}}
 
-::: {{ cookiecutter.__module_name }}
+::: {{__module_name}}

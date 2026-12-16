@@ -17,7 +17,7 @@ If `CLAUDE.md` or `.claude/CLAUDE.md` appears later, consolidate duplicated guid
 - **Packaging**: **Hatchling** (`[build-system]` in `pyproject.toml`).
 - **Lint & format**: **Ruff** (`ruff check`, `ruff format`) and **pre-commit** (see `.pre-commit-config.yaml`).
 - **Tests**: **pytest** (`pixi run test` or the task name defined for tests).
-- **CLI**: **Typer** — entrypoint wired in `pyproject.toml` under `[project.scripts]`; implementation lives under `{{ cookiecutter.__module_name }}/`.
+- **CLI**: **Typer** — entrypoint wired in `pyproject.toml` under `[project.scripts]`; implementation lives under `{{ __module_name }}/`.
 - **Docs**: **MkDocs** (Material) when the docs workflow is used (`mkdocs.yaml`, `docs/`).
 - **Notebooks**: **Marimo** — prefer Marimo (`.py` notebooks with reactive execution) over Jupyter for exploratory work. Always launch in **sandboxed mode**: `uvx marimo edit --sandbox <folder>` (use `.` for the current directory). This ensures a fresh isolated environment with the latest package versions resolved automatically via `uvx`.
 

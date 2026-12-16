@@ -1,4 +1,4 @@
-# Run pytest (including Cookiecutter bake tests) on push and pull requests.
+# Run pytest (including bake tests) on push and pull requests.
 name: Tests
 
 on:

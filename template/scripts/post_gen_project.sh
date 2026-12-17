@@ -4,10 +4,8 @@ set -e
 
 echo "🚀 Initializing your new Python project..."
 
-# Cookiecutter runs this hook with cwd already at the generated project root
-# (the folder named "{{ cookiecutter.__repo_name }}"). Only cd if we are still
-# in the parent directory (older/alternate Cookiecutter behavior).
-REPO="{{ cookiecutter.__repo_name }}"
+# Navigate to the project root if not already there
+REPO="{{ __repo_name }}"
 if [ "$(basename "$PWD")" != "$REPO" ] && [ -d "$REPO" ]; then
   cd "$REPO"
 fi
@@ -15,7 +13,7 @@ fi
 # Create .env file
 echo "📝 Creating .env file..."
 cat > .env << 'EOF'
-# Environment variables for {{ cookiecutter.project_name }}
+# Environment variables for {{ project_name }}
 # NOTE: This file is _never_ committed into the git repository!
 #       It might contain secrets (e.g. API keys) that should never be exposed publicly.
 # export ENV_VAR="some_value"
@@ -75,7 +73,7 @@ find . -name "*.bak" -delete
 git init -b main
 
 # Prompt user about creating GitHub repository
-REPO_NAME="{{ cookiecutter.__repo_name }}"
+REPO_NAME="{{__repo_name}}"
 echo ""
 
 if [ -t 0 ]; then
@@ -170,7 +168,7 @@ if [[ $REPLY =~ ^[Yy]$ ]]; then
     echo "📦 Creating GitHub repository..."
     gh repo create "${GITHUB_USERNAME}/${REPO_NAME}" \
         --private \
-        --description "{{ cookiecutter.short_description }}" \
+        --description "{{short_description}}" \
         --source . \
         --remote origin \
         --push

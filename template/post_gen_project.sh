@@ -65,7 +65,7 @@ echo "📋 Email: ${EMAIL}"
 
 # Replace placeholders in generated files
 echo "🔧 Filling in inferred values..."
-sed -i.bak "s|__GITHUB_USERNAME__|${GITHUB_USERNAME}|g" README.md mkdocs.yaml docs/index.md
+sed -i.bak "s|__GITHUB_USERNAME__|${GITHUB_USERNAME}|g" README.md zensical.yaml docs/index.md
 sed -i.bak "s|__FULL_NAME__|${FULL_NAME}|g" README.md
 find . -name "*.bak" -delete
 

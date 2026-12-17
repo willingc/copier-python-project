@@ -42,6 +42,6 @@ __package_name:
 
 _tasks:
   # Run the script in the newly generated project directory
-  - "bash scripts/post_gen_project.sh"
+  - "bash post_gen_project.sh"
   # Clean up the script so it isn't left in the user's repo
-  - "rm -rf scripts"
+  - "rm post_gen_project.sh"

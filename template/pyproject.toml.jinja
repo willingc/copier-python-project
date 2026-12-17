@@ -72,7 +72,7 @@ arg-type-hints-in-docstring = false
 check-return-types = false
 
 [project]
-name = "{{__package_name}}"
+name = {{__package_name}}
 version = "0.0.1"
 # NOTE: move dependencies into this section if you need to distribute the project as a Python package.
 requires-python = ">=3.15"
@@ -92,7 +92,7 @@ dependencies = [
 readme = "README.md"
 
 [project.scripts]
-"{{__cli_name}}" = "{{__module_name}}.cli:app"
+{{__cli_name}} = "{{__module_name}}.cli:app"
 
 
 [tool.coverage.run]
@@ -105,7 +105,7 @@ channels = ["conda-forge"]
 platforms = ["osx-arm64", "linux-64"]
 
 [tool.pixi.pypi-dependencies]
-"{{__package_name}}" = { path = ".", editable = true }
+{{__package_name}} = { path = ".", editable = true }
 
 # NOTE: Core dependencies (needed for running the program) go here.
 [tool.pixi.dependencies]

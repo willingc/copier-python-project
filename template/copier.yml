@@ -9,39 +9,40 @@ short_description:
   type: str
   help: What is a short description of the project?
 
-__project_kebabcase:
+project_kebabcase:
   type: str
   default: "{{project_name.lower().replace(' ', '-')}}"
 
-__project_snakecase:
+project_snakecase:
   type: str
   default: "{{project_name.lower().replace(' ', '_').replace('-', '_')}}"
 
-__cli_name:
+cli_name:
   type: str
-  default: "{{__project_kebabcase }}"
+  default: "{{ project_kebabcase }}"
 
-__conda_env_name:
+conda_env_name:
   type: str
-  default: "{{__project_kebabcase }}"
+  default: "{{ project_kebabcase }}"
 
-__repo_name:
+repo_name:
   type: str
-  default: "{{__project_kebabcase }}"
+  default: "{{ project_kebabcase }}"
 
-__module_name:
+module_name:
   type: str
-  default: "{{__project_snakecase }}"
+  default: "{{ project_snakecase }}"
 
-__package_name:
+package_name:
   type: str
-  default: "{{__project_kebabcase }}"
+  default: "{{ project_kebabcase }}"
 
 #_copy_without_render:
 #  [".agents/skills/**"]
 
 _tasks:
   # Run the script in the newly generated project directory
-  - "bash post_gen_project.sh"
+  - "cat pyproject.toml"
+  #- "bash post_gen_project.sh"
   # Clean up the script so it isn't left in the user's repo
-  - "rm post_gen_project.sh"
+  #- "rm post_gen_project.sh"

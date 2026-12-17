@@ -75,11 +75,11 @@ The following are inferred automatically from your environment (no prompts):
 
 The template automatically generates:
 
-- **__project_kebabcase**: URL-friendly version (e.g., "my-awesome-analysis")
-- **__project_snakecase**: Python-friendly version (e.g., "my_awesome_analysis")
-- **__module_name**: Python module name
-- **__package_name**: PyPI package name
-- **__repo_name**: GitHub repository name
+- **project_kebabcase**: URL-friendly version (e.g., "my-awesome-analysis")
+- **project_snakecase**: Python-friendly version (e.g., "my_awesome_analysis")
+- **module_name**: Python module name
+- **package_name**: PyPI package name
+- **repo_name**: GitHub repository name
 
 ## Generated Project Structure
 
@@ -248,8 +248,8 @@ zensical gh-deploy
 The template uses Jinja2 templating. Key variables:
 
 - `{{ project_name }}`: Full project name
-- `{{ __module_name }}`: Python module name
-- `{{ __package_name }}`: Package name
+- `{{_module_name }}`: Python module name
+- `{{ package_name }}`: Package name
 
 ### Hooks
 

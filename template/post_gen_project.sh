@@ -5,7 +5,7 @@ set -e
 echo "🚀 Initializing your new Python project..."
 
 # Navigate to the project root if not already there
-REPO="{{ __repo_name }}"
+REPO="{{ repo_name }}"
 if [ "$(basename "$PWD")" != "$REPO" ] && [ -d "$REPO" ]; then
   cd "$REPO"
 fi
@@ -73,7 +73,7 @@ find . -name "*.bak" -delete
 git init -b main
 
 # Prompt user about creating GitHub repository
-REPO_NAME="{{__repo_name}}"
+REPO_NAME="{{repo_name}}"
 echo ""
 
 if [ -t 0 ]; then

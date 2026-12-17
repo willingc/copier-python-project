@@ -42,7 +42,6 @@ package_name:
 
 _tasks:
   # Run the script in the newly generated project directory
-  - "cat pyproject.toml"
-  #- "bash post_gen_project.sh"
+  - "bash post_gen_project.sh"
   # Clean up the script so it isn't left in the user's repo
-  #- "rm post_gen_project.sh"
+  - "rm post_gen_project.sh"

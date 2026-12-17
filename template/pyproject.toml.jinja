@@ -92,7 +92,7 @@ dependencies = [
 readme = "README.md"
 
 [project.scripts]
-{{__cli_name}} = "{{__module_name}}.cli:app"
+"{{__cli_name}}" = "{{__module_name}}.cli:app"
 
 
 [tool.coverage.run]
@@ -105,7 +105,7 @@ channels = ["conda-forge"]
 platforms = ["osx-arm64", "linux-64"]
 
 [tool.pixi.pypi-dependencies]
-{{__package_name}} = { path = ".", editable = true }
+"{{__package_name}}" = { path = ".", editable = true }
 
 # NOTE: Core dependencies (needed for running the program) go here.
 [tool.pixi.dependencies]
@@ -119,8 +119,6 @@ hypothesis = "*"
 # NOTE: Docs dependencies (needed for documentation and notebooks) go here.
 [tool.pixi.feature.docs.dependencies]
 zensical = "*"
-mkdocs-material = "*"
-mknotebooks = "*"
 
 [tool.pixi.feature.devtools.dependencies]
 pre-commit = "*"
@@ -128,11 +126,11 @@ hatch = "*"
 ruff = "*"
 
 # NOTE: CUDA feature is inspired by https://github.com/prefix-dev/pixi/issues/1051#issuecomment-2088820974
-{ [tool.pixi.feature.cuda]
-system-requirements = { cuda = "12" }
+#[tool.pixi.feature.cuda]
+#system-requirements = { cuda = "12" }
 
-[tool.pixi.feature.cuda.target.linux-64.dependencies]
-jaxlib = { version = "*", build = "*cuda12*" }
+#[tool.pixi.feature.cuda.target.linux-64.dependencies]
+#jaxlib = { version = "*", build = "*cuda12*" }
 
 [tool.pixi.feature.tests.tasks]
 test = "pytest"
@@ -153,4 +151,4 @@ update = "pre-commit autoupdate"
 default = { features = ["tests", "devtools", "setup"] }
 docs = { features = ["docs"] }
 tests = { features = ["tests", "setup"] }
-cuda = { features = ["tests", "devtools", "setup", "cuda"] }
+#cuda = { features = ["tests", "devtools", "setup", "cuda"] }

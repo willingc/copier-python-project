@@ -1,4 +1,5 @@
 # Copier configuration file for the project template
+
 # questions
 project_name:
   type: str
@@ -38,3 +39,9 @@ __package_name:
 
 #_copy_without_render:
 #  [".agents/skills/**"]
+
+_tasks:
+  # Run the script in the newly generated project directory
+  - "bash scripts/post_gen_project.sh"
+  # Clean up the script so it isn't left in the user's repo
+  - "rm -rf scripts"

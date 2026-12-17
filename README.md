@@ -2,6 +2,8 @@
 
 A modern, opinionated Python project template for data science and scientific computing projects.
 
+I use this for my personal projects and is inspired by Eric Ma's cookiecutter python project template.
+
 ## Overview
 
 This template creates a fully-featured Python project with modern tooling and best practices built-in. It's designed for data science, scientific computing, and research projects that need robust development workflows.
